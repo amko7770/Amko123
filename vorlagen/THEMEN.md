@@ -8,3 +8,7 @@
 | 2026-12-22 | Berliner, Krapfen oder Pfannkuchen? (Ragebait) | erklaervideo-berliner |
 | 2026-12-22 | Adidas gegen Puma: die Brüder Dassler | erklaervideo-dassler |
 | 2026-12-22 | Emu-Krieg 1932 in Australien | erklaervideo-emu-krieg |
+| 2026-12-22 | Emu-Krieg 1932, neue Fassung im Krimi-Look | krimi-stil/emu |
+| 2026-12-22 | Victor Lustig verkauft den Eiffelturm | krimi-stil/eiffel |
+| 2026-12-22 | Weihnachtsfrieden 1914 | krimi-stil/frieden |
+| 2026-12-22 | Japan isst Hähnchen zu Weihnachten (Ragebait) | krimi-stil/kfc |
