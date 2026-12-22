@@ -25,3 +25,7 @@ Länge = Ende der Stimme + etwa 1,5 Sekunden.
 ## Fotos
 Alte Fotos (gemeinfrei) können als `ph/name.jpg` (1080x1920) in den Videoordner und mit `P('name',t)` ins Bild.
 `krimi/fotosuche.py` sucht bei Wikimedia Commons samt Lizenz. Langsam fragen, das Archiv bremst schnell (Fehler 429).
+
+## TikTok-Shop-Video
+`shop-boxhandschuhe/` ist ein Beispiel mit echtem Produktfoto: `cut.py <Foto>` stellt frei (Koordinaten anpassen), Ergebnis nach `ph/*.png`.
+`ton.py` baut `voice.wav` und `words.json` aus der Gratis-Stimme. Für Werbung immer die Gratis-Stimme nehmen.

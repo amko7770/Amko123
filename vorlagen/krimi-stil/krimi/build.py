@@ -3,7 +3,7 @@
 # CFG-Woerter: erstes Vorkommen; 'wort@12' = erstes Vorkommen ab Sekunde 12
 import json,re,sys,base64,glob,os
 END=float(sys.argv[1]);W=json.load(open('words.json'));N=[re.sub(r'\W','',w[0].lower()) for w in W]
-PH={os.path.basename(p)[:-4]:'data:image/jpeg;base64,'+base64.b64encode(open(p,'rb').read()).decode() for p in glob.glob('ph/*.jpg')}
+PH={os.path.basename(p)[:-4]:'data:image/'+('png' if p.endswith('png') else 'jpeg')+';base64,'+base64.b64encode(open(p,'rb').read()).decode() for p in glob.glob('ph/*.jpg')+glob.glob('ph/*.png')}
 def f(p,fr=0):
     q=p.split();return next(W[i][1] for i in range(len(N)) if W[i][1]>=fr-.01 and N[i:i+len(q)]==q)
 D=os.path.dirname(os.path.abspath(__file__));sc=open('sc.js').read();C=json.loads(re.search(r'CFG (.*?) \*/',sc)[1]);src=open(D+'/lib.js').read()+sc
