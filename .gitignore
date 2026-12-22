@@ -1,0 +1,3 @@
+
+# Fertige Videos nicht ins Repository, sonst wird es zu gross
+output/*.mp4
