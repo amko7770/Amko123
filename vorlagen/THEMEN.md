@@ -12,3 +12,6 @@
 | 2026-12-22 | Victor Lustig verkauft den Eiffelturm | krimi-stil/eiffel |
 | 2026-12-22 | Weihnachtsfrieden 1914 | krimi-stil/frieden |
 | 2026-12-22 | Japan isst Hähnchen zu Weihnachten (Ragebait) | krimi-stil/kfc |
+| 2026-12-23 | Eierpunsch-Aufstand in West Point 1826 | krimi-stil/punsch |
+| 2026-12-23 | Rudolph das Rentier war Kaufhaus-Werbung | krimi-stil/rudolph |
+| 2026-12-23 | Weihnachtsgurke: der deutsche Brauch, den kaum ein Deutscher kennt (Ragebait) | krimi-stil/gurke |

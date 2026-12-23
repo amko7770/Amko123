@@ -50,3 +50,7 @@ const UHR=(h,m)=>`<circle r=330 fill="#f4f1ee" stroke="#8a7d7e" stroke-width=16 
 const KREUZ=(x,y,s,p,q=p)=>g(x,y,s,0,1,DR('M-200 -200L200 200',566,p,R,44)+DR('M200 -200L-200 200',566,q,R,44));
 const BALK=(x,y,w,p,c=R)=>`<rect x=${x} y=${y} width=${w} height=70 rx=35 fill="#1d1a1b" stroke="#5a5455" stroke-width=4 /><rect x=${x+8} y=${y+8} width=${Math.max(54,(w-16)*p)} height=54 rx=27 fill="${c}"/>`;
 const TIP=(t,ro,y,z,v=26)=>{let u=Math.floor(t*v);return ro.map(([s,c],i)=>{const p=s.slice(0,Math.max(0,u));u-=s.length;return `<text x=80 y=${y+i*z*1.12} font-size=${fit(s,920,z)} font-weight=900 letter-spacing=-.045em fill="${c}">${p}</text>`}).join('')};
+// TX: mehrere Zeilen untereinander, Groesse und Abstand automatisch: TX(t, obereKante, [Start,'TEXT',maxGroesse,Farbe], ...)
+const TX=(t,y,...r)=>r.map(([at,s,z=190,c=W0])=>{const q=fit(s,920,z);y+=q*.98;const h=L(t,at,s,y,{z:q,c});y+=q*.1;return h}).join('');
+const SNE=(t,n=34)=>[...Array(n)].map((_,i)=>`<circle cx=${rnd(i+20)*1080+Math.sin(t+i)*30} cy=${(rnd(i+60)*1960+t*(90+rnd(i)*80))%1960} r=${3+rnd(i+7)*5} fill="#fff" opacity=${.25+rnd(i+2)*.4} />`).join('');
+const MEN=(c='#33282a',l='#a08f91')=>`<path d="M-90 330V60Q-90 -40 0 -40Q90 -40 90 60V330Z" fill="${c}"/><circle cy=-90 r=54 fill="${c}"/><path d="M-90 330V60Q-90 -40 -40 -40" stroke="${l}" stroke-width=5 fill=none />`;
