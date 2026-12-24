@@ -15,3 +15,6 @@
 | 2026-12-23 | Eierpunsch-Aufstand in West Point 1826 | krimi-stil/punsch |
 | 2026-12-23 | Rudolph das Rentier war Kaufhaus-Werbung | krimi-stil/rudolph |
 | 2026-12-23 | Weihnachtsgurke: der deutsche Brauch, den kaum ein Deutscher kennt (Ragebait) | krimi-stil/gurke |
+| 2026-12-24 | Juliane Koepcke: Flugzeugabsturz an Heiligabend 1971 | krimi-stil/sturz |
+| 2026-12-24 | Als Weihnachten in England verboten war (Plum-Pudding-Krawalle) | krimi-stil/verbot |
+| 2026-12-24 | Christkind gegen Weihnachtsmann (Ragebait) | krimi-stil/christkind |
