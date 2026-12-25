@@ -18,3 +18,6 @@
 | 2026-12-24 | Juliane Koepcke: Flugzeugabsturz an Heiligabend 1971 | krimi-stil/sturz |
 | 2026-12-24 | Als Weihnachten in England verboten war (Plum-Pudding-Krawalle) | krimi-stil/verbot |
 | 2026-12-24 | Christkind gegen Weihnachtsmann (Ragebait) | krimi-stil/christkind |
+| 2026-12-25 | Sergej Krikaljow: im All, als die Sowjetunion verschwand | krimi-stil/kosmonaut |
+| 2026-12-25 | Jingle Bells ist kein Weihnachtslied, erstes Lied im All | krimi-stil/jingle |
+| 2026-12-25 | Kein Recht auf Umtausch (Ragebait) | krimi-stil/umtausch |
