@@ -21,3 +21,6 @@
 | 2026-12-25 | Sergej Krikaljow: im All, als die Sowjetunion verschwand | krimi-stil/kosmonaut |
 | 2026-12-25 | Jingle Bells ist kein Weihnachtslied, erstes Lied im All | krimi-stil/jingle |
 | 2026-12-25 | Kein Recht auf Umtausch (Ragebait) | krimi-stil/umtausch |
+| 2026-12-26 | Käsefondue und das Schweizer Käse-Kartell (Käseunion) | krimi-stil/fondue |
+| 2026-12-26 | Monopoly: geklaute Idee, Elizabeth Magie | krimi-stil/monopoly |
+| 2026-12-26 | Keine Wäsche zwischen den Jahren, Raunächte (Ragebait) | krimi-stil/waesche |
