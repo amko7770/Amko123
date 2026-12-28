@@ -24,3 +24,6 @@
 | 2026-12-26 | Käsefondue und das Schweizer Käse-Kartell (Käseunion) | krimi-stil/fondue |
 | 2026-12-26 | Monopoly: geklaute Idee, Elizabeth Magie | krimi-stil/monopoly |
 | 2026-12-26 | Keine Wäsche zwischen den Jahren, Raunächte (Ragebait) | krimi-stil/waesche |
+| 2026-12-28 | Samoa löschte den 30. Dezember 2011 (Datumsgrenze) | krimi-stil/samoa |
+| 2026-12-28 | Erstes Kino 1895: die Panik vor dem Zug ist wohl eine Legende, Méliès | krimi-stil/kino |
+| 2026-12-28 | Bleigießen ist verboten (Ragebait) | krimi-stil/blei |
