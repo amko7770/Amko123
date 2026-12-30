@@ -27,3 +27,6 @@
 | 2026-12-28 | Samoa löschte den 30. Dezember 2011 (Datumsgrenze) | krimi-stil/samoa |
 | 2026-12-28 | Erstes Kino 1895: die Panik vor dem Zug ist wohl eine Legende, Méliès | krimi-stil/kino |
 | 2026-12-28 | Bleigießen ist verboten (Ragebait) | krimi-stil/blei |
+| 2026-12-30 | Schneekatastrophe 1978/79: Silvester-Eiszeit, Geburt im Panzer (Schneebaby) | krimi-stil/schnee |
+| 2026-12-30 | Millennium-Bug Silvester 1999, warum fast nichts passierte, 2038 | krimi-stil/y2k |
+| 2026-12-30 | Böllerverbot: Niederlande zum ersten Mal ohne, Deutschland streitet (Ragebait) | krimi-stil/boeller |
