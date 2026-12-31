@@ -3,80 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muşkara Nussfachgeschäft in Dortmund</title>
-<meta name="description" content="Sonnenblumenkerne, Pistazien, Antep-Pistazien und Cashewkerne nach Gewicht. Muşkara, Borsigplatz 7, 44145 Dortmund.">
-<meta name="theme-color" content="#1f35d6">
-<link rel="icon" href="assets/eins_pistazie.webp" type="image/webp">
-<link rel="preload" as="image" href="assets/blume.webp">
+<title>Muşkara: Nüsse und Kerne aus Dortmund</title>
+<meta name="description" content="Pistazien, Antep-Pistazien, Cashewkerne und Sonnenblumenkerne. Muşkara Nussfachgeschäft, Borsigplatz 7, 44145 Dortmund.">
+<meta name="theme-color" content="#0a0f33">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/nah_mix.webp">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#sorten">Zu den Sorten springen</a>
+<a class="skip" href="#produkte">Zu den Produkten springen</a>
 
-<header class="hero">
-  <nav class="nav" aria-label="Hauptmenü">
-    <a class="marke" href="#">Muşkara</a>
-    <a href="#sorten">Sorten</a>
-    <a href="#waage">Waage</a>
+<header class="kopf">
+  <a class="marke" href="#"><img src="assets/logo.webp" width="160" height="160" alt="">Muşkara</a>
+  <nav class="links" id="menue" aria-label="Hauptmenü">
+    <a href="#produkte">Produkte</a>
+    <a href="#ueber">Über uns</a>
     <a href="#laden">Laden</a>
   </nav>
-  <img class="blume" src="assets/blume.webp" width="1500" height="1500" fetchpriority="high" alt="Sonnenblume, gelegt aus Sonnenblumenkernen, Pistazien, Antep-Pistazien und Cashewkernen">
-  <div class="hero-text">
-    <h1>Gute Nüsse. Genau abgewogen.</h1>
-    <p>Dein Nussfachgeschäft am Borsigplatz in Dortmund. Du sagst, wie viel, wir füllen ab.</p>
-    <a class="knopf" href="#waage">Preis ausrechnen</a>
+  <div class="werkzeuge">
+    <button class="icon menue-knopf" id="menue-knopf" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+    <a class="icon" href="tel:+492319818020" aria-label="Anrufen: 0231 9818020">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.8a12 12 0 0 0 5.7 5.7L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></a>
+    <button class="icon" id="korb-knopf" type="button" aria-label="Warenkorb öffnen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1 13H5zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span class="zahl" id="korb-zahl" hidden></span></button>
   </div>
 </header>
 
+<section class="held">
+  <img src="assets/nah_mix.webp" width="1920" height="1200" alt="" fetchpriority="high">
+  <div>
+    <h1>Vorsicht:<br>Eine Handvoll <span class="strich">reicht nie.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11C80 3 200 4 297 9M40 17C120 11 200 12 270 15"/></svg></span></h1>
+    <div class="knoepfe">
+      <a class="knopf" href="#produkte" data-zeige="pistazien">Feine Pistazien</a>
+      <a class="knopf" href="#produkte" data-zeige="kerne">Knackige Kerne</a>
+    </div>
+  </div>
+</section>
+
 <main>
-  <section id="sorten" aria-labelledby="sorten-h">
-    <h2 id="sorten-h" class="versteckt">Sorten und Preise</h2>
-    <div class="regal" id="regal"></div>
+  <section class="produkte" id="produkte" aria-label="Produkte">
+    <div class="tabs" role="tablist" aria-label="Sortiment" id="tabs">
+      <button role="tab" type="button" id="tab-alle" data-tab="alle" aria-controls="karten">Alle</button>
+      <button role="tab" type="button" id="tab-pistazien" data-tab="pistazien" aria-controls="karten">Pistazien</button>
+      <button role="tab" type="button" id="tab-kerne" data-tab="kerne" aria-controls="karten">Kerne</button>
+    </div>
+    <p class="tab-text" id="tab-text"></p>
+    <div class="karten" id="karten" role="tabpanel"></div>
   </section>
 
-  <section id="waage" class="waage" aria-labelledby="waage-h">
-    <div class="waage-kopf">
-      <h2 id="waage-h">Leg deine Tüte auf die Waage</h2>
-      <p>Stell ein, wie viel du von jeder Sorte möchtest. Die Waage zeigt dir sofort, was es kostet.</p>
-    </div>
-    <div class="regler" id="regler"></div>
-    <div class="geraet">
-      <div class="haufen" id="haufen" aria-hidden="true"></div>
-      <div class="schale" aria-hidden="true"></div>
-      <div class="hals" aria-hidden="true"></div>
-      <div class="koerper">
-        <dl class="anzeige" aria-live="polite" aria-atomic="true">
-          <div><dt>Gewicht</dt><dd id="gewicht"></dd></div>
-          <div><dt>Preis</dt><dd id="preis"></dd></div>
-        </dl>
-        <div class="aktionen">
-          <button class="knopf" id="kopieren" type="button">Einkaufszettel kopieren</button>
-          <button class="leise" id="leeren" type="button">Waage leeren</button>
-        </div>
-        <p class="meldung" id="meldung" role="status"></p>
+  <section class="banner">
+    <img src="assets/nah_pistazie.webp" width="1600" height="1000" loading="lazy" alt="Antep-Pistazien aus der Nähe">
+    <p>Antep-Pistazien: kleiner, grüner und <span class="strich">voller Geschmack.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11C80 3 200 4 297 9M40 17C120 11 200 12 270 15"/></svg></span></p>
+    <button class="knopf" type="button" data-produkt="antep">Antep-Pistazien ansehen</button>
+  </section>
+
+  <section class="ueber" id="ueber">
+    <h2>Bei uns dreht sich alles um <span class="strich">die Nuss.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11C80 3 200 4 297 9M40 17C120 11 200 12 270 15"/></svg></span></h2>
+    <p>Muşkara ist das Nussfachgeschäft am Borsigplatz in Dortmund. Im Laden stehen Nüsse und Kerne in langen Reihen von Glasbehältern. Du zeigst, was du möchtest, und wir füllen es dir ab.</p>
+    <p>Hier findest du vier unserer Sorten mit Preis. Stell deine Bestellung zusammen und hol sie bei uns ab.</p>
+  </section>
+
+  <section class="doppel" id="laden">
+    <div class="doppel-text">
+      <img src="assets/nah_sonne.webp" width="1100" height="900" loading="lazy" alt="">
+      <h2>Komm vorbei am Borsigplatz</h2>
+      <address>Muşkara Nussfachgeschäft<br>Borsigplatz 7, 44145 Dortmund</address>
+      <div class="knoepfe">
+        <a class="knopf" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mu%C5%9Fkara+Nussfachgesch%C3%A4ft+Borsigplatz+7+44145+Dortmund" target="_blank" rel="noopener">Route öffnen</a>
+        <a class="knopf rand" href="https://www.google.com/maps/search/?api=1&amp;query=Mu%C5%9Fkara+Nussfachgesch%C3%A4ft+Dortmund" target="_blank" rel="noopener">Öffnungszeiten ansehen</a>
       </div>
     </div>
+    <img src="assets/nah_cashew.webp" width="1100" height="900" loading="lazy" alt="Cashewkerne aus der Nähe">
   </section>
 
-  <section id="laden" class="laden" aria-labelledby="laden-h">
-    <h2 id="laden-h">Komm vorbei am Borsigplatz</h2>
-    <address>
-      Muşkara Nussfachgeschäft<br>
-      Borsigplatz 7<br>
-      44145 Dortmund
-    </address>
-    <div class="laden-aktionen">
-      <a class="knopf" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mu%C5%9Fkara+Nussfachgesch%C3%A4ft+Borsigplatz+7+44145+Dortmund" target="_blank" rel="noopener">Route öffnen</a>
-      <a class="knopf hell" href="tel:+492319818020">0231 9818020 anrufen</a>
-      <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Mu%C5%9Fkara+Nussfachgesch%C3%A4ft+Dortmund" target="_blank" rel="noopener">Aktuelle Öffnungszeiten bei Google ansehen</a>
+  <section class="vorteile" aria-label="So kaufst du bei uns ein">
+    <div>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h32M12 16c0 7 5 11 12 11s12-4 12-11M24 27v5M12 40l3-8h18l3 8zM24 35v2"/></svg>
+      <h3>Genau abgefüllt</h3><p>250 g, 500 g oder 1 kg. Im Laden bekommst du auch jede andere Menge.</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20l4-11h24l4 11M8 20c0 6 8 6 8 0 0 6 8 6 8 0 0 6 8 6 8 0 0 6 8 6 8 0M11 25v15h26V25M20 40V30h8v10"/></svg>
+      <h3>Im Laden abholen</h3><p>Gib deine Liste am Telefon durch oder zeig sie direkt an der Theke.</p>
+    </div>
+    <div>
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 11h32v22H24l-9 7v-7H8zM16 19h16M16 25h10"/></svg>
+      <h3>Persönlich beraten</h3><p>Du weißt nicht, welche Sorte passt? Ruf an oder frag uns im Laden.</p>
     </div>
   </section>
 </main>
 
 <footer>
-  <p>Muşkara Nussfachgeschäft, Dortmund</p>
-  <p>Alle Preise pro Kilogramm. Produktbilder sind Illustrationen.</p>
+  <div class="fuss">
+    <img src="assets/logo.webp" width="160" height="160" loading="lazy" alt="Muşkara">
+    <div><h3>Muşkara Nussfachgeschäft</h3><p>Borsigplatz 7<br>44145 Dortmund</p><p><a href="tel:+492319818020">0231 9818020</a></p></div>
+    <div><h3>Menü</h3><ul><li><a href="#produkte">Produkte</a></li><li><a href="#ueber">Über uns</a></li><li><a href="#laden">Laden</a></li></ul></div>
+  </div>
+  <p class="klein">© 2026 Muşkara Nussfachgeschäft. Produktbilder sind Illustrationen.</p>
 </footer>
+
+<dialog class="detail" id="detail" aria-labelledby="d-name">
+  <button class="icon zu" type="button" data-zu aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <img id="d-bild" width="960" height="1200" alt="">
+  <div class="detail-text">
+    <h2 id="d-name"></h2>
+    <p id="d-text"></p>
+    <fieldset><legend>Menge</legend><div class="groessen" id="d-groessen"></div></fieldset>
+    <p class="d-preis"><strong id="d-preis"></strong> <span id="d-kilo"></span></p>
+    <button class="knopf dunkel" id="d-rein" type="button">In den Warenkorb</button>
+  </div>
+</dialog>
+
+<dialog class="korb" id="korb" aria-labelledby="k-titel">
+  <div class="korb-kopf"><h2 id="k-titel">Warenkorb</h2>
+    <button class="icon" type="button" data-zu aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <ul id="k-liste"></ul>
+  <div class="leer" id="k-leer"><p>Hier ist noch nichts drin.</p><button class="knopf dunkel" type="button" data-zu>Nüsse aussuchen</button></div>
+  <div class="korb-fuss" id="k-fuss">
+    <p class="summe"><span>Zusammen</span><strong id="k-summe"></strong></p>
+    <p>Du bezahlst bei der Abholung im Laden.</p>
+    <a class="knopf dunkel" href="tel:+492319818020">Zum Bestellen anrufen</a>
+    <button class="knopf rand-dunkel" id="k-kopie" type="button">Liste kopieren</button>
+    <p id="k-meldung" role="status"></p>
+  </div>
+</dialog>
 <script src="script.js"></script>
 </body>
 </html>
