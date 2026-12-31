@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muşkara Nussfachgeschäft in Dortmund</title>
+<meta name="description" content="Sonnenblumenkerne, Pistazien, Antep-Pistazien und Cashewkerne nach Gewicht. Muşkara, Borsigplatz 7, 44145 Dortmund.">
+<meta name="theme-color" content="#1f35d6">
+<link rel="icon" href="assets/eins_pistazie.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/blume.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#sorten">Zu den Sorten springen</a>
+
+<header class="hero">
+  <nav class="nav" aria-label="Hauptmenü">
+    <a class="marke" href="#">Muşkara</a>
+    <a href="#sorten">Sorten</a>
+    <a href="#waage">Waage</a>
+    <a href="#laden">Laden</a>
+  </nav>
+  <img class="blume" src="assets/blume.webp" width="1500" height="1500" fetchpriority="high" alt="Sonnenblume, gelegt aus Sonnenblumenkernen, Pistazien, Antep-Pistazien und Cashewkernen">
+  <div class="hero-text">
+    <h1>Gute Nüsse. Genau abgewogen.</h1>
+    <p>Dein Nussfachgeschäft am Borsigplatz in Dortmund. Du sagst, wie viel, wir füllen ab.</p>
+    <a class="knopf" href="#waage">Preis ausrechnen</a>
+  </div>
+</header>
+
+<main>
+  <section id="sorten" aria-labelledby="sorten-h">
+    <h2 id="sorten-h" class="versteckt">Sorten und Preise</h2>
+    <div class="regal" id="regal"></div>
+  </section>
+
+  <section id="waage" class="waage" aria-labelledby="waage-h">
+    <div class="waage-kopf">
+      <h2 id="waage-h">Leg deine Tüte auf die Waage</h2>
+      <p>Stell ein, wie viel du von jeder Sorte möchtest. Die Waage zeigt dir sofort, was es kostet.</p>
+    </div>
+    <div class="regler" id="regler"></div>
+    <div class="geraet">
+      <div class="haufen" id="haufen" aria-hidden="true"></div>
+      <div class="schale" aria-hidden="true"></div>
+      <div class="hals" aria-hidden="true"></div>
+      <div class="koerper">
+        <dl class="anzeige" aria-live="polite" aria-atomic="true">
+          <div><dt>Gewicht</dt><dd id="gewicht"></dd></div>
+          <div><dt>Preis</dt><dd id="preis"></dd></div>
+        </dl>
+        <div class="aktionen">
+          <button class="knopf" id="kopieren" type="button">Einkaufszettel kopieren</button>
+          <button class="leise" id="leeren" type="button">Waage leeren</button>
+        </div>
+        <p class="meldung" id="meldung" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="laden" class="laden" aria-labelledby="laden-h">
+    <h2 id="laden-h">Komm vorbei am Borsigplatz</h2>
+    <address>
+      Muşkara Nussfachgeschäft<br>
+      Borsigplatz 7<br>
+      44145 Dortmund
+    </address>
+    <div class="laden-aktionen">
+      <a class="knopf" href="https://www.google.com/maps/dir/?api=1&amp;destination=Mu%C5%9Fkara+Nussfachgesch%C3%A4ft+Borsigplatz+7+44145+Dortmund" target="_blank" rel="noopener">Route öffnen</a>
+      <a class="knopf hell" href="tel:+492319818020">0231 9818020 anrufen</a>
+      <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Mu%C5%9Fkara+Nussfachgesch%C3%A4ft+Dortmund" target="_blank" rel="noopener">Aktuelle Öffnungszeiten bei Google ansehen</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Muşkara Nussfachgeschäft, Dortmund</p>
+  <p>Alle Preise pro Kilogramm. Produktbilder sind Illustrationen.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
